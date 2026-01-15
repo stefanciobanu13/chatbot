@@ -1,0 +1,44 @@
+# domain.yml - Bot FAQ Rasa
+
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_data
+  - ask_system
+  - ask_flask
+  - ask_metrics
+  - recommend_movies 
+
+responses:
+  utter_greet:
+    - text: "Salut! Sunt botul tău FAQ. Cu ce te pot ajuta?"
+  utter_goodbye:
+    - text: "La revedere! Să ai o zi bună!"
+  utter_answer_data:
+    - text: "Folosim setul de date MovieLens."
+  utter_answer_system:
+    - text: "Sistemul folosește un autoencoder pentru recomandări."
+  utter_answer_flask:
+    - text: "Flask este un microframework Python pentru aplicații web."
+  utter_answer_metrics:
+    - text: "Folosim metrici precum RMSE și MAE pentru evaluare."
+
+entities:
+  - genre
+
+slots:
+   genre:
+     type: text
+     influence_conversation: true
+     mappings:
+     - type: from_entity
+       entity: genre
+
+actions:
+  - action_recommend_movies
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true 

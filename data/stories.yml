@@ -1,0 +1,22 @@
+ersion: "3.1"
+
+stories:
+- story: FAQ recomandare
+  steps:
+    - intent: faq_recomandare
+    - action: utter_faq_recomandare
+
+- story: FAQ date
+  steps:
+    - intent: faq_date
+    - action: utter_faq_date
+
+- story: FAQ flask
+  steps:
+    - intent: faq_flask
+    - action: utter_faq_flask
+
+- story: FAQ metrici
+  steps:
+    - intent: faq_metrici
+    - action: utter_faq_metrici

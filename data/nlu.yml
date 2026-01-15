@@ -1,0 +1,26 @@
+version: "3.1"
+
+nlu:
+- intent: faq_recomandare
+  examples: |
+    - cum functioneaza sistemul de recomandare
+    - explica sistemul de recomandare
+    - cum face recomandari
+
+- intent: faq_date
+  examples: |
+    - ce date folositi
+    - ce dataset folositi
+    - de unde sunt datele
+
+- intent: faq_flask
+  examples: |
+    - ce este flask
+    - explica flask
+    - la ce foloseste flask
+
+- intent: faq_metrici
+  examples: |
+    - ce metrici sunt folosite
+    - ce metrici folositi
+    - cum evaluati modelul
